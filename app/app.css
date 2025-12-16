@@ -7,9 +7,63 @@
 
 html,
 body {
-  @apply bg-white dark:bg-gray-950;
+  @apply text-white dark:bg-black;
 
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+}
+
+* {
+  @apply text-black font-sans;
+}
+
+/*NAVBAR*/
+.navbar-container{
+  @apply flex justify-center items-center bg-cyan-500;
+}
+.navbar-col{
+  @apply flex justify-end text-2xl space-x-4 p-4 w-full max-w-7xl cursor-pointer hover:text-white;
+}
+
+/*DESCRIPCIÓN*/
+/* .section-inicio{
+  @apply flex justify-center my-20;
+} */
+.section-inicio-informacion{
+  @apply p-10;
+}
+.section-inicio-descripcion{
+  @apply flex-row items-center bg-cyan-100 rounded-4xl p-10;
+}
+.section-inicio-catalogos{
+  @apply mt-10 items-center bg-cyan-100 rounded-4xl p-10;
+}
+.card-catalogo{
+  @apply flex flex-col items-center m-4 p-4 bg-white rounded-lg shadow-lg;
+}
+.img-catalogo{
+  @apply flex mb-6;
+}
+
+/*CATALOGOS*/
+.catalogos-container{
+  @apply flex flex-col justify-center my-20;
+}
+.catalogo-card{
+  @apply flex flex-col items-center m-4 p-4 bg-cyan-100 rounded-lg shadow-lg;
+}
+
+/*FOOTER*/
+footer{
+  @apply flex flex-col items-center bg-cyan-400 pt-10 w-full;
+}
+.footer-container{
+  @apply flex w-full max-w-7xl px-4 py-2;
+}
+.footer-logo{
+  @apply text-2xl font-bold;
+}
+.footer-links{
+  @apply flex justify-end space-x-6;
 }
